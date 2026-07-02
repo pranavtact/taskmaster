@@ -1,0 +1,2 @@
+-- Baseline migration for phase 0.
+-- Future phases will add the domain schema, indexes, and constraints here.
