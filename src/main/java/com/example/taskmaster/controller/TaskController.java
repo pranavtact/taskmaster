@@ -15,7 +15,6 @@ import com.example.taskmaster.entity.TaskStatus;
 import com.example.taskmaster.security.UserPrincipal;
 import com.example.taskmaster.service.TaskService;
 import jakarta.validation.Valid;
-import java.util.Optional;
 import org.springframework.data.domain.Page;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
